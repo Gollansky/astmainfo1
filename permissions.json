@@ -1,0 +1,15 @@
+{
+  "screen": "allow",
+  "route": "allow",
+  "scan": "allow",
+  "catalog": "allow",
+  "search": "allow",
+  "read_skill": "allow",
+  "run_script": "allow",
+  "find_europe_pmc": "ask",
+  "find_doaj": "ask",
+  "get_peak_flow_reading": "allow",
+  "calculate_peak_flow_percent": "allow",
+  "compose": "allow",
+  "check_citations": "allow"
+}

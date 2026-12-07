@@ -1,0 +1,52 @@
+articles:
+  - id: ACT
+    file: price-2025-ru.txt
+    source: Price et al. · EAACI Position Paper, Allergy (2025)
+    version: 2025
+    doi: 10.1111/all.16573
+    url: https://pmc-oa-opendata.s3.amazonaws.com/PMC12186601.1/PMC12186601.1.pdf
+    license: CC BY 4.0
+    answers:
+      - id: ACT-01
+        topic: physical-activity
+        paragraph_start: Физические упражнения — важная часть лечения людей с астмой
+      - id: ACT-02
+        topic: after-exacerbation
+        paragraph_start: После острого обострения следует воздержаться от физических нагрузок
+      - id: AIR-01
+        topic: air-forecast
+        paragraph_start: Ежедневно проверяйте текущие и прогнозируемые показатели качества воздуха
+
+  - id: HOME
+    file: sina-2024-ru.txt
+    source: Al-Moamary et al. · SINA Guidelines, Annals of Thoracic Medicine (2024)
+    version: 2024
+    doi: 10.4103/atm.atm_248_23
+    url: https://pmc-oa-opendata.s3.amazonaws.com/PMC10911239.1/PMC10911239.1.pdf
+    license: CC BY-NC-SA 4.0
+    answers:
+      - id: HOME-01
+        topic: smoke-at-home
+        paragraph_start: Основной загрязнитель воздуха в помещениях связан с воздействием табачного дыма.
+      - id: HOME-02
+        topic: indoor-allergens
+        paragraph_start: В помещениях встречаются самые разные аллергены
+      - id: HOME-03
+        topic: food
+        paragraph_start: Пища и пищевые добавки редко провоцируют астму.
+      - id: HOME-04
+        topic: exercising-outdoors
+        paragraph_start: Рекомендуется избегать интенсивных физических нагрузок на улице
+
+  - id: HOME-OLD
+    file: sina-2021-ru.txt
+    source: Al-Moamary et al. · архивная редакция рекомендаций SINA (2021)
+    version: 2021
+    doi: 10.4103/atm.ATM_697_20
+    url: https://pmc-oa-opendata.s3.amazonaws.com/PMC7908897.1/PMC7908897.1.pdf
+    license: CC BY-NC-SA 4.0
+    archived: true
+    answers:
+      - id: HOME-01-OLD
+        topic: smoke-at-home
+        paragraph_start: Основной загрязнитель воздуха в помещениях связан с воздействием табачного дыма.
